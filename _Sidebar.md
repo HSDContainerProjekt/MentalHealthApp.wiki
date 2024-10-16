@@ -1,1 +1,1 @@
-Zeitleiste
+Seitenleiste
