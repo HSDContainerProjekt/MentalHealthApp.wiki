@@ -7,6 +7,6 @@ Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer 
 
 
 ## Organisatorisches
-[Zeitplanung](Zeitplanung)
-[Protokolle](Protokolle)
+* [Zeitplanung](Zeitplanung)
+* [Protokolle](Protokolle)
 
