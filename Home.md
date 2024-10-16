@@ -1,3 +1,3 @@
 MentalHealthApp
 
-[Zeitplanung](Home/Zeitplanung)
+[Zeitplanung](Zeitplanung)
