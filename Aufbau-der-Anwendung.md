@@ -67,7 +67,7 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 ![Stilvorschlag](https://github.com/user-attachments/assets/f2f57572-75b1-4d5d-8a94-1bbd0f670421)
 #### 5.1 friend_collection_me | Meine Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
-Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Informationen des Users und zeigt diese in Optik eines Freundebuchs an. Die Daten können im nachhinein noch bearbeitet werden. Die Informationen werden zusätzlich dafür genutzt um in den Büchern seiner Freunde angezeigt zu werden.
+Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Informationen des Users und zeigt diese in Optik eines Freundebuchs an. Die Daten können im nachhinein noch bearbeitet werden. Die Informationen werden zusätzlich dafür genutzt um in den Büchern seiner Freunde angezeigt zu werden. Zusätzlich werden hier Auszeichnungen angezeigt, die man durch das erledigen der Routinen erhalten kann.
 
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
