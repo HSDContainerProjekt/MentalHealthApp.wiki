@@ -8,6 +8,8 @@ In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte + Anfor
 - Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
 - Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
 
+***
+
 ### 1. landing_page | Startseite
 <ins> Beschreibung Allgemein: </ins> <br>
 Die landing_page beschreibt die erste Seite der App, die der User nach dem Start sieht.
