@@ -8,6 +8,7 @@
   - Deutsch
     - Git Wiki 
     - Issues 
+    - Commit Nachrichten
 
 ###  Dateinamen in Dart 
   - snake_case 
