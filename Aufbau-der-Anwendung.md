@@ -77,8 +77,10 @@ Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute
 
 ### 6. ressources | Ressourcen 
 <ins> Beschreibung Allgemein: </ins> <br>
+Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen.
 
 <ins> Beschreibung Tutorial: </ins> <br>
+- Filter einmal ausprobieren
 
 ## Erste Skizze
 ![App-Konzept-1](https://github.com/user-attachments/assets/847a34df-cae2-42b4-9860-955dc36634a2)
