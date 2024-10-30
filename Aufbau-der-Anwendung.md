@@ -54,14 +54,17 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 #### 5.1 friend_collection_me
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Informationen des Users und zeigt diese in Optik eines Freundebuchs an. Die Daten können im nachhinein noch bearbeitet werden. Die Informationen werden zusätzlich dafür genutzt um in den Büchern seiner Freunde angezeigt zu werden.
+
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
 
 #### 5.2 friend_collection_birthday_calender
 <ins> Beschreibung Allgemein: </ins> <br>
 Der friend_collection_birthday_calender dient als Übersicht über die Geburtstage der befreundeten Personen des Users. Zusätzlich ist es eine Art Inhaltsverzeichnis, welches das einfache springen zu den jeweiligen Seiten der befreundeten Personen ermöglicht und die Navigation vereinfacht. 
+
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
+
 #### 5.3 friend_collection_friend
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreundeten Personen der User ab und zeigt die detaillierte Übersicht der Person. 
