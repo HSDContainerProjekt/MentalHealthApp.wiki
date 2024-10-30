@@ -65,6 +65,7 @@ Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation z
 #### 5.3 friend_collection_friend
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreundeten Personen der User ab und zeigt die detaillierte Übersicht der Person. 
+
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
 
