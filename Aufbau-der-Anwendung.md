@@ -1,0 +1,76 @@
+# Aufbau der Anwendung 
+In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte + Anforderungen definiert. 
+
+***
+
+## Struktur
+### 0. Grundstruktur 
+- Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
+- Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
+
+### 1. landing_page 
+<ins> Beschreibung Allgemein: </ins> <br>
+Die landing_page beschreibt die erste Seite der App, die der User nach dem Start sieht.
+ 
+<ins> Beschreibung Tutorial: </ins> <br>
+/
+***
+
+### 2. table_of_contents 
+<ins> Beschreibung Allgemein: </ins> <br>
+Der table_of_contents beschreibt das Inhaltsverzeichnis unserer Anwendung. Hier gelangt der User, mithilfe von Verlinkungen, auf die verschiedenen Seiten unserer Anwendung. Die Einträge des Inhaltsverzeichnis stimmen mit den Navigationsreitern überein. 
+
+<ins> Beschreibung Tutorial: </ins> <br>
+Das Tutorial des table_of_contents dient zur Erklärung der Bedienung des Inhaltsverzeichnisses und der einzelnen Reiter. 
+
+***
+
+### 3. main_page 
+<ins> Beschreibung Allgemein: </ins> <br>
+Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, die seine wichtigsten (= favorisiert & dringlich) Aufgaben visualisieren. 
+
+![Priorisierung Aufgaben](https://github.com/user-attachments/assets/0c4016d6-c5c4-49a4-97e5-0a869d244c64)
+
+<ins> Beschreibung Tutorial: </ins> <br>
+Das Tutorial der main_page dient zur Erklärung der Aufgaben und ihrer Priorisierung. 
+
+***
+
+### 4. routine_tracking
+#### 4.1 routine_tracking_overview
+<ins> Beschreibung Allgemein: </ins> <br>
+
+<ins> Beschreibung Tutorial: </ins> <br>
+ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
+
+#### 4.2 routine_tracking_detailview
+<ins> Beschreibung Allgemein: </ins> <br>
+
+<ins> Beschreibung Tutorial: </ins> <br>
+
+***
+
+### 5. friend_collection
+#### 5.1 friend_collection_me
+<ins> Beschreibung Allgemein: </ins> <br>
+Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Informationen des Users und zeigt diese in Optik eines Freundebuchs an. Die Daten können im nachhinein noch bearbeitet werden. Die Informationen werden zusätzlich dafür genutzt um in den Büchern seiner Freunde angezeigt zu werden.
+<ins> Beschreibung Tutorial: </ins> <br>
+Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
+
+#### 5.2 friend_collection_birthday_calender
+<ins> Beschreibung Allgemein: </ins> <br>
+Der friend_collection_birthday_calender dient als Übersicht über die Geburtstage der befreundeten Personen des Users. Zusätzlich ist es eine Art Inhaltsverzeichnis, welches das einfache springen zu den jeweiligen Seiten der befreundeten Personen ermöglicht und die Navigation vereinfacht. 
+<ins> Beschreibung Tutorial: </ins> <br>
+Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
+#### 5.3 friend_collection_friend
+<ins> Beschreibung Allgemein: </ins> <br>
+Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreundeten Personen der User ab und zeigt die detaillierte Übersicht der Person. 
+<ins> Beschreibung Tutorial: </ins> <br>
+Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
+### 6. ressources 
+<ins> Beschreibung Allgemein: </ins> <br>
+
+<ins> Beschreibung Tutorial: </ins> <br>
+
+## Erste Skizze
+![App-Konzept-1](https://github.com/user-attachments/assets/847a34df-cae2-42b4-9860-955dc36634a2)
