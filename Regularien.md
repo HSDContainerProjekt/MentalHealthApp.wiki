@@ -19,6 +19,9 @@
 ###  Klassenbennenung
   - UpperCamelCase 
 
+###  Variablenbennenung
+  - UpperCamelCase 
+
 ###  Dart Doc 
   - /// Doc Kommentare
   - https://dart.dev/effective-dart/documentation
