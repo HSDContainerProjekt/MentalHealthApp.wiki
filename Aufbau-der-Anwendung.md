@@ -108,13 +108,14 @@ Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute
 
 ### 6. resources | Ressourcen 
 <ins> Beschreibung Allgemein: </ins> <br>
-Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen. Ressourcen sind Hochsschulpsychlogen der jeweiligen Hochschulen und eine ambulante Anlaufstelle für jede Stadt.
+Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen. Ressourcen sind Hochschulpsychlogen der jeweiligen Hochschulen und eine ambulante Anlaufstelle für jede Stadt.
 
 <ins> Beschreibung Tutorial: </ins> <br>
 - Filter einmal ausprobieren
 
 <ins> Anforderungen: </ins> <br>
-
+- Filtern nach Städten
+- Filtern nach Hochschulen
 ***
 
 ## Anhang
