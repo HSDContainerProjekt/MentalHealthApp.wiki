@@ -75,7 +75,7 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 
 ***
 
-### 5. friend_collection | [Freundebuch](Freundebuch)
+### 5. friend_collection | [Freundebuch](friend_collection--Freundebuch)
 ![Stilvorschlag](https://github.com/user-attachments/assets/f2f57572-75b1-4d5d-8a94-1bbd0f670421)
 #### 5.1 friend_collection_me | Meine Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
