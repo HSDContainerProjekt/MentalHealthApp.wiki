@@ -63,7 +63,7 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 
 ***
 
-### 5. friend_collection | Freundebuch
+### 5. friend_collection | [Freundebuch](Freundebuch)
 ![Stilvorschlag](https://github.com/user-attachments/assets/f2f57572-75b1-4d5d-8a94-1bbd0f670421)
 #### 5.1 friend_collection_me | Meine Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
@@ -94,7 +94,7 @@ Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute
 
 ***
 
-### 6. ressources | Ressourcen 
+### 6. resources | Ressourcen 
 <ins> Beschreibung Allgemein: </ins> <br>
 Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen. Ressourcen sind Hochsschulpsychlogen der jeweiligen Hochschulen und eine ambulante Anlaufstelle für jede Stadt.
 
