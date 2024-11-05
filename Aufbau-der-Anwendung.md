@@ -2,15 +2,16 @@
 In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte (in ganzen Sätzen) + Anforderungen (in Form von Stichpunkten) definiert. 
 
 ***
+[Struktur](#Struktur)
+- [0. Grundstruktur](#0-grundstruktur)<br>
+- [1. landing_page](#1-landing_page--Startseite)<br>
+- [2. table_of_contents](#2-table_of_contents--inhaltsverzeichnis)<br>
+- [3. main_page](#3-main_page--hauptseite)<br>
+- [4. routine_tracking](#4-routine_tracking--routinentracking)<br>
+- [5. friend_collection](#5-friend_collection--freundebuch)<br>
+- [6. resources](#6-resources--ressourcen)<br>
 
-[0. Grundstruktur](#Grundstruktur)<br>
-[1. landing_page](#1-landing_page--Startseite)<br>
-[2. table_of_contents](#table_of_contents)<br>
-[3. main_page](#main_page)<br>
-[4. routine_tracking](#routine_tracking)<br>
-[5. friend_collection](#friend_collection)<br>
-[6. resources](#resources)<br>
-[7. Anhang](#Anhang)<br>
+[Anhang](#anhang)<br>
 
 ***
 
@@ -114,6 +115,8 @@ Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wi
 
 <ins> Anforderungen: </ins> <br>
 
-##Anhang
+***
+
+## Anhang
 ### Erste Skizze
 ![App-Konzept-1](https://github.com/user-attachments/assets/847a34df-cae2-42b4-9860-955dc36634a2)
