@@ -1,6 +1,15 @@
 # Aufbau der Anwendung 
 In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte (in ganzen Sätzen) + Anforderungen (in Form von Stichpunkten) definiert. 
 
+[0. Grundstruktur](#Grundstruktur)
+[1. landing_page](#landing_page)
+[2. table_of_contents](#table_of_contents)
+[3. main_page] (#main_page)
+[4. routine_tracking](#routine_tracking)
+[5. friend_collection](#friend_collection)
+[6. resources](#resources)
+[7. Anhang](#Anhang)
+
 ***
 
 ## Struktur
@@ -103,5 +112,6 @@ Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wi
 
 <ins> Anforderungen: </ins> <br>
 
-## Erste Skizze
+##Anhang
+### Erste Skizze
 ![App-Konzept-1](https://github.com/user-attachments/assets/847a34df-cae2-42b4-9860-955dc36634a2)
