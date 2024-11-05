@@ -1,14 +1,16 @@
 # Aufbau der Anwendung 
 In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte (in ganzen Sätzen) + Anforderungen (in Form von Stichpunkten) definiert. 
 
-[0. Grundstruktur](#Grundstruktur)
-[1. landing_page](#landing_page)
-[2. table_of_contents](#table_of_contents)
-[3. main_page] (#main_page)
-[4. routine_tracking](#routine_tracking)
-[5. friend_collection](#friend_collection)
-[6. resources](#resources)
-[7. Anhang](#Anhang)
+***
+
+[0. Grundstruktur](#Grundstruktur)<br>
+[1. landing_page](#landing_page)<br>
+[2. table_of_contents](#table_of_contents)<br>
+[3. main_page](#main_page)<br>
+[4. routine_tracking](#routine_tracking)<br>
+[5. friend_collection](#friend_collection)<br>
+[6. resources](#resources)<br>
+[7. Anhang](#Anhang)<br>
 
 ***
 
