@@ -24,6 +24,7 @@ Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer 
 
 ### Organisatorisches
 - [Regularien](Regularien)
+- [Protokolle](Protokolle)
 
 ### Weiteres
 - [Anforderungsanalyse](Anforderungsanalyse)
