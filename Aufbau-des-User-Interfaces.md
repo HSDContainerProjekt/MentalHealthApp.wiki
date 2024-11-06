@@ -41,7 +41,7 @@ Das Tutorial des table_of_contents dient zur Erklärung der Bedienung des Inhalt
 
 ***
 
-### 3. main_page | Hauptseite
+### 3. main_page | [Hauptseite](main_page-%7C-Hauptseite)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, die seine wichtigsten (= favorisiert & dringlich) Aufgaben visualisieren. 
 
