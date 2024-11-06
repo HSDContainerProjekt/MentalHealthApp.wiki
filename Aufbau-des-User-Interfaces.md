@@ -23,10 +23,10 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 
 ***
 
-### 1. landing_page | (Startseite)
+### 1. landing_page | [Startseite](landing_page-%7C-Startseite)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die landing_page beschreibt die erste Seite der App, die der User nach dem Start sieht.
- 
+
 <ins> Beschreibung Tutorial: </ins> <br>
 /
 
