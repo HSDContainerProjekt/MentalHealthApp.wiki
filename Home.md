@@ -1,5 +1,5 @@
 # MentalHealthApp
-[@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974), [@Lilli](https://github.com/LiFiWi)
+Author: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974), [@Lilli](https://github.com/LiFiWi)
 
 Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer sollen ihre eigene Lebensweise tracken können um diese zu verbessern. Besonders ist, dass die getrackten positiven Eigenschaften in Form eines Tieres wiedergespiegelt werden. Da die App eine Art Tagebuch der Eigenengesundheit ist wird diese auch als Buch dargestellt. Desweiteren bietet die App eine Möglichkeit sich Freunden zu vernetzten, um sich gegenseitig zu motivieren und zu unterstützen die selbstgesetzten Ziele zu ererichen.
 
