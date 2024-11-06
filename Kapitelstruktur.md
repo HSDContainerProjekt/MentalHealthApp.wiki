@@ -48,22 +48,8 @@ Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, d
 <ins> Beschreibung Allgemein: </ins> <br>
 Durch Routinen kann der Nutzer seine Verhaltensangewohnheiten tracken. Routinen fragen den Nutzer, ob dieser eine Aufgabe erledigt hat. Der Nutzer muss dabei selber bewerten wie gut er diese Aufgabe erledigt hat.
 
-Eigenschaften von Routinen:
-- Titel
-- Aufgaben Beschreibung
-- Zeitpunkt der Abfragen (z.B. einmal Täglich Abends 18Uhr)
-- Bewertungskriterium (eine Routine kann eine oder mehrere verschiedende Kriterien haben)
-  - Erledigt/Nicht Erledigt (zwei Knöpfe)
-  - Zahlenbereich (Slider oder einzugebende Zahl (min und max Wert))
-  - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
-  - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
-
 #### 4.2 routine_tracking_detailview | Detailansicht des Routinentrackings
 <ins> Beschreibung Allgemein: </ins> <br>
-
-
-
-<ins> Beschreibung Tutorial: </ins> <br>
 
 ***
 
