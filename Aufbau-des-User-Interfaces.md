@@ -32,7 +32,7 @@ Die landing_page beschreibt die erste Seite der App, die der User nach dem Start
 
 ***
 
-### 2. table_of_contents | [Inhaltsverzeichnis] (table_of_contents-%7C-Inhaltsverzeichnis)
+### 2. table_of_contents | [Inhaltsverzeichnis](table_of_contents-%7C-Inhaltsverzeichnis)
 <ins> Beschreibung Allgemein: </ins> <br>
 Der table_of_contents beschreibt das Inhaltsverzeichnis unserer Anwendung. Hier gelangt der User, mithilfe von Verlinkungen, auf die verschiedenen Seiten unserer Anwendung. Die Einträge des Inhaltsverzeichnis stimmen mit den Navigationsreitern überein. 
 
