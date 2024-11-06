@@ -5,6 +5,6 @@
 
 ## Technische Details
 
-# DB-Schema
+### DB-Schema
 
 <img width="498" alt="image" src="https://github.com/user-attachments/assets/79a8ea71-7011-4422-9942-3558cf423df8">
