@@ -3,8 +3,6 @@ Um gute Angewohnheiten zu itablieren und zu festigen, ist es wichtig diese Häuf
 
 Routinen sind Tätigkeiten, welche dem Nutzer in festen Intervallen angezeigt werden. Dies geschieht sowohl beim starten der App auf dem Hauptbildschirm, als auch bei abwesendheit durch Benachrichtungen. 
 
-## User 
-
 Eigenschaften von Routinen:
 - Titel
 - Aufgaben Beschreibung
@@ -15,4 +13,3 @@ Eigenschaften von Routinen:
   - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
 
-## Technische Details 
