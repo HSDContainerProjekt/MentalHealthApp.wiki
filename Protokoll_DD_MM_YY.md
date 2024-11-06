@@ -1,5 +1,6 @@
 # Protokoll vom DD.MM.YY
-Anwesende Personen: Jan, Jonas, Svenja, Kord, Nina, Lilli 
+Anwesende Personen: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974), [@Lilli](https://github.com/LiFiWi)
+
 Protokoll geschrieben von: -
 
 Topics:
