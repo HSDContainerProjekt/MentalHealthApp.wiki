@@ -1,4 +1,4 @@
-Seitenleiste
+Inhaltsverzeichnis des Wikis 
 - [Hauptseite](wiki)
 - [Kapitelstruktur](Kapitelstruktur)
   - [1. landing_page | Startseite](landing_page-%7C-Startseite)
