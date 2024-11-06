@@ -1,5 +1,5 @@
 Inhaltsverzeichnis des Wikis 
-- [Hauptseite](wiki#mentalhealthapp)
+- [Hauptseite]()
 - [Kapitelstruktur](Kapitelstruktur)
   - [1. landing_page | Startseite](landing_page-%7C-Startseite)
   - [2. table_of_contents | Inhaltsverzeichnis](table_of_contents-%7C-Inhaltsverzeichnis)
