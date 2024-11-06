@@ -1,4 +1,4 @@
-# Sprache
+# Sprache [#1](../issues/1)
 Die App unterstützt mehrere Sprachen, welche abhängig der Handyeinstellung gewählt wird.
 
 ## Unterstützte Sprachen
