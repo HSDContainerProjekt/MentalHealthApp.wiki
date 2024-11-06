@@ -7,6 +7,7 @@ Seitenleiste
   - [4. routine_tracking | Routinentracking](routine_tracking-%7C-Routinentracking)
   - [5. friend_collection | Freundebuch](friend_collection-%7C-Freundebuch)
   - [6. resources | Ressourcen](resources-%7C-Ressourcen)
+
 Technische Details
 - [Regularien](Regularien)
 - [Sprachen](Localization)
