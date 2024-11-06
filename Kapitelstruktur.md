@@ -27,17 +27,11 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 <ins> Beschreibung Allgemein: </ins> <br>
 Die landing_page beschreibt die erste Seite der App, die der User nach dem Start sieht.
 
-<ins> Beschreibung Tutorial: </ins> <br>
-/
-
 ***
 
 ### 2. table_of_contents | [Inhaltsverzeichnis](table_of_contents-%7C-Inhaltsverzeichnis)
 <ins> Beschreibung Allgemein: </ins> <br>
 Der table_of_contents beschreibt das Inhaltsverzeichnis unserer Anwendung. Hier gelangt der User, mithilfe von Verlinkungen, auf die verschiedenen Seiten unserer Anwendung. Die Einträge des Inhaltsverzeichnis stimmen mit den Navigationsreitern überein. 
-
-<ins> Beschreibung Tutorial: </ins> <br>
-Das Tutorial des table_of_contents dient zur Erklärung der Bedienung des Inhaltsverzeichnisses und der einzelnen Reiter. 
 
 ***
 
@@ -46,9 +40,6 @@ Das Tutorial des table_of_contents dient zur Erklärung der Bedienung des Inhalt
 Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, die seine wichtigsten (= favorisiert & dringlich) Aufgaben visualisieren. 
 
 ![Priorisierung Aufgaben](https://github.com/user-attachments/assets/0c4016d6-c5c4-49a4-97e5-0a869d244c64)
-
-<ins> Beschreibung Tutorial: </ins> <br>
-Das Tutorial der main_page dient zur Erklärung der Aufgaben und ihrer Priorisierung. 
 
 ***
 
@@ -67,12 +58,6 @@ Eigenschaften von Routinen:
   - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
 
-
-<ins> Beschreibung Tutorial: </ins> <br>
-ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
-
-<ins> Anforderungen: </ins> <br>
-
 #### 4.2 routine_tracking_detailview | Detailansicht des Routinentrackings
 <ins> Beschreibung Allgemein: </ins> <br>
 
@@ -88,31 +73,19 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Informationen des Users und zeigt diese in Optik eines Freundebuchs an. Die Daten können im nachhinein noch bearbeitet werden. Die Informationen werden zusätzlich dafür genutzt um in den Büchern seiner Freunde angezeigt zu werden. Zusätzlich werden hier Auszeichnungen angezeigt, die man durch das erledigen der Routinen erhalten kann.
 
-<ins> Beschreibung Tutorial: </ins> <br>
-Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
-
 #### 5.2 friend_collection_birthday_calender | Geburtstagskalender (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
 Der friend_collection_birthday_calender dient als Übersicht über die Geburtstage der befreundeten Personen des Users. Zusätzlich ist es eine Art Inhaltsverzeichnis, welches das einfache springen zu den jeweiligen Seiten der befreundeten Personen ermöglicht und die Navigation vereinfacht. 
 
-<ins> Beschreibung Tutorial: </ins> <br>
-Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
-
 #### 5.3 friend_collection_friend | Freunde Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreundeten Personen der User ab und zeigt die detaillierte Übersicht der Person. 
-
-<ins> Beschreibung Tutorial: </ins> <br>
-Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
 
 ***
 
 ### 6. resources | [Ressourcen](resources-%7C-Ressourcen)
 <ins> Beschreibung Allgemein: </ins> <br>
 Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen. Ressourcen sind Hochschulpsychlogen der jeweiligen Hochschulen und eine ambulante Anlaufstelle für jede Stadt.
-
-<ins> Beschreibung Tutorial: </ins> <br>
-- Filter einmal ausprobieren
 
 ***
 
