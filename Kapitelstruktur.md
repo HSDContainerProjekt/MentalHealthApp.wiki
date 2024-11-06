@@ -23,19 +23,19 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 
 ***
 
-### 1. landing_page | [Startseite](landing_page-%7C-Startseite)
+### 1. landing_page | [Startseite](Startseite)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die landing_page beschreibt die erste Seite der App, die der User nach dem Start sieht.
 
 ***
 
-### 2. table_of_contents | [Inhaltsverzeichnis](table_of_contents-%7C-Inhaltsverzeichnis)
+### 2. table_of_contents | [Inhaltsverzeichnis](Inhaltsverzeichnis)
 <ins> Beschreibung Allgemein: </ins> <br>
 Der table_of_contents beschreibt das Inhaltsverzeichnis unserer Anwendung. Hier gelangt der User, mithilfe von Verlinkungen, auf die verschiedenen Seiten unserer Anwendung. Die Einträge des Inhaltsverzeichnis stimmen mit den Navigationsreitern überein. 
 
 ***
 
-### 3. main_page | [Hauptseite](main_page-%7C-Hauptseite)
+### 3. main_page | [Hauptseite](Hauptseite)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, die seine wichtigsten (= favorisiert & dringlich) Aufgaben visualisieren. 
 
@@ -43,7 +43,7 @@ Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, d
 
 ***
 
-### 4. routine_tracking | [Routinentracking](routine_tracking-%7C-Routinentracking)
+### 4. routine_tracking | [Routinentracking](Routinentracking)
 #### 4.1 routine_tracking_overview | Übersicht des Routinentrackings
 <ins> Beschreibung Allgemein: </ins> <br>
 Durch Routinen kann der Nutzer seine Verhaltensangewohnheiten tracken. Routinen fragen den Nutzer, ob dieser eine Aufgabe erledigt hat. Der Nutzer muss dabei selber bewerten wie gut er diese Aufgabe erledigt hat.
@@ -53,7 +53,7 @@ Durch Routinen kann der Nutzer seine Verhaltensangewohnheiten tracken. Routinen 
 
 ***
 
-### 5. friend_collection | [Freundebuch](friend_collection-%7C-Freundebuch)
+### 5. friend_collection | [Freundebuch](Freundebuch)
 ![Stilvorschlag](https://github.com/user-attachments/assets/f2f57572-75b1-4d5d-8a94-1bbd0f670421)
 #### 5.1 friend_collection_me | Meine Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
@@ -69,7 +69,7 @@ Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreund
 
 ***
 
-### 6. resources | [Ressourcen](resources-%7C-Ressourcen)
+### 6. resources | [Ressourcen](Ressourcen)
 <ins> Beschreibung Allgemein: </ins> <br>
 Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wie trinkt man genügend Wasser) zeigen zu lassen. Ressourcen sind Hochschulpsychlogen der jeweiligen Hochschulen und eine ambulante Anlaufstelle für jede Stadt.
 
