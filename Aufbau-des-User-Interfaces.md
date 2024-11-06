@@ -16,7 +16,7 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 
 ***
 
-## Struktur | [Regularien](Regularien)
+## Struktur 
 ### 0. Grundstruktur eines Kapitels
 - Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
 - Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
