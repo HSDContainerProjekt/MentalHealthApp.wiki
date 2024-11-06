@@ -19,5 +19,9 @@ Beispiele:
   - ... etc. 
 
 
-<ins> Beschreibung Tutorial friends_collection_me: </ins> <br>
+<ins> Beschreibung Tutorial friend_collection_me: </ins> <br>
 Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
+
+
+<ins> Beschreibung Tutorial friend_collection_birthday_calender: </ins> <br>
+Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
