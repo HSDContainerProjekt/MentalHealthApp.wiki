@@ -25,3 +25,6 @@ Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzuste
 
 <ins> Beschreibung Tutorial friend_collection_birthday_calender: </ins> <br>
 Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
+
+<ins> Beschreibung Tutorial friend_collection_friend: </ins> <br>
+Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
