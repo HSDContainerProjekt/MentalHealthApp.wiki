@@ -1,5 +1,6 @@
-# Aufbau der Anwendung 
-In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte (in ganzen Sätzen) + Anforderungen (in Form von Stichpunkten) definiert. 
+# Aufbau des User Interfaces
+In diesem Abschnitt werden die einzelnen Themenbereiche benannt und ihre Inhalte (in ganzen Sätzen) definiert. 
+Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel umfasst. Ein Themenbereich definiert einen Aspekt der Anwendung, mit ihren Unterkategorien. 
 
 ***
 [Struktur](#Struktur)
@@ -16,7 +17,7 @@ In diesem Abschnitt werden die einzelnen Seiten benannt und ihre Inhalte (in gan
 ***
 
 ## Struktur
-### 0. Grundstruktur 
+### 0. Grundstruktur einer Seite 
 - Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
 - Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
 
@@ -29,8 +30,6 @@ Die landing_page beschreibt die erste Seite der App, die der User nach dem Start
 <ins> Beschreibung Tutorial: </ins> <br>
 /
 
-<ins> Anforderungen: </ins> <br>
-
 ***
 
 ### 2. table_of_contents | Inhaltsverzeichnis
@@ -39,8 +38,6 @@ Der table_of_contents beschreibt das Inhaltsverzeichnis unserer Anwendung. Hier 
 
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des table_of_contents dient zur Erklärung der Bedienung des Inhaltsverzeichnisses und der einzelnen Reiter. 
-
-<ins> Anforderungen: </ins> <br>
 
 ***
 
@@ -52,8 +49,6 @@ Die main_page zeigt den vom User ausgewählten Charakter umgeben von Symbolen, d
 
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial der main_page dient zur Erklärung der Aufgaben und ihrer Priorisierung. 
-
-<ins> Anforderungen: </ins> <br>
 
 ***
 
@@ -85,8 +80,6 @@ ihren dazugehörigen Werkzeugen (= Hinzufügen, Bearbeiten´, etc.)
 
 <ins> Beschreibung Tutorial: </ins> <br>
 
-<ins> Anforderungen: </ins> <br>
-
 ***
 
 ### 5. friend_collection | [Freundebuch](friend_collection-%7C-Freundebuch)
@@ -98,8 +91,6 @@ Die friend_collection_me Seite ermöglicht das vermerken der persönlichen Infor
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
 
-<ins> Anforderungen: </ins> <br>
-
 #### 5.2 friend_collection_birthday_calender | Geburtstagskalender (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
 Der friend_collection_birthday_calender dient als Übersicht über die Geburtstage der befreundeten Personen des Users. Zusätzlich ist es eine Art Inhaltsverzeichnis, welches das einfache springen zu den jeweiligen Seiten der befreundeten Personen ermöglicht und die Navigation vereinfacht. 
@@ -107,16 +98,12 @@ Der friend_collection_birthday_calender dient als Übersicht über die Geburtsta
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation zwischen den  Freundebuchseiten zu erklären.
 
-<ins> Anforderungen: </ins> <br>
-
 #### 5.3 friend_collection_friend | Freunde Seite (im Freundebuch)
 <ins> Beschreibung Allgemein: </ins> <br>
 Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreundeten Personen der User ab und zeigt die detaillierte Übersicht der Person. 
 
 <ins> Beschreibung Tutorial: </ins> <br>
 Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
-
-<ins> Anforderungen: </ins> <br>
 
 ***
 
@@ -127,9 +114,6 @@ Bei den Ressourcen hat man die Möglichkeit sich Hilfsangebote und Tipps(z.B. wi
 <ins> Beschreibung Tutorial: </ins> <br>
 - Filter einmal ausprobieren
 
-<ins> Anforderungen: </ins> <br>
-- Filtern nach Städten
-- Filtern nach Hochschulen
 ***
 
 ## Anhang
