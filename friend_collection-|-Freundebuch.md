@@ -1,5 +1,5 @@
-# Freundebuch
-
+# friend_collection | Freundebuch
+## User 
 Eine Freundebuchseite zeigt eine Übersicht an Badges, die man durch erfüllen der Aufgaben sammeln kann.
 Eine Freundebuchseite umfasst an Informationen: 
 - So Sehe ich aus: (Bild des Avatar) 
@@ -28,3 +28,5 @@ Das Tutorial des friend_collection_birthday_calender dient dazu die Navigation z
 
 <ins> Beschreibung Tutorial friend_collection_friend: </ins> <br>
 Das Tutorial der friend_collection_friend Seite erklärt die einzelnen Attribute der befreundeten Person. 
+
+## Technische Details
