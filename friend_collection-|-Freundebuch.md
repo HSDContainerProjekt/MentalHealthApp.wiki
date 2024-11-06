@@ -17,3 +17,7 @@ Beispiele:
   - ... Gericht 
   - ... Buch
   - ... etc. 
+
+
+<ins> Beschreibung Tutorial friends_collection_me: </ins> <br>
+Das Tutorial des friend_collection_me dient dazu die Funktion der Seite vorzustellen und zu erklären wie Daten eingetragen und bearbeitet werden können.
