@@ -2,7 +2,7 @@
 Anwesende Personen: Jan, Jonas, Svenja, Kord, Nina, Lilli 
 Protokoll geschrieben von: -
 
-Tops:
+Topics:
 1. Protokoll vom letzten Mal abgesegnet
 2. Rückblick auf die letzte Woche
 3. Top 1 ...
