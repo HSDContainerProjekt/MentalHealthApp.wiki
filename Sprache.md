@@ -1,6 +1,7 @@
-# Localization
+# Sprache
+Die App unterstützt mehrere Sprachen, welche abhängig der Handyeinstellung gewählt wird.
 
-## Sprachen
+## Unterstützte Sprachen
 - Englisch 'en'
 - Deutsch 'de'
 
