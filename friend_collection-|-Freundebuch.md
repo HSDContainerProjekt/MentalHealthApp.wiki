@@ -1,5 +1,6 @@
 # Freundebuch
 
+Eine Freundebuchseite zeigt eine Übersicht an Badges, die man durch erfüllen der Aufgaben sammeln kann.
 Eine Freundebuchseite umfasst an Informationen: 
 - So Sehe ich aus: (Bild des Avatar) 
 
