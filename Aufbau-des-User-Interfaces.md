@@ -4,7 +4,7 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 
 ***
 [Struktur](#Struktur)
-- [0. Grundstruktur](#0-grundstruktur)<br>
+- [0. Grundstruktur](#0-grundstruktur-eines-kapitels)<br>
 - [1. landing_page](#1-landing_page--Startseite)<br>
 - [2. table_of_contents](#2-table_of_contents--inhaltsverzeichnis)<br>
 - [3. main_page](#3-main_page--hauptseite)<br>
@@ -17,7 +17,7 @@ Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel 
 ***
 
 ## Struktur
-### 0. Grundstruktur einer Seite 
+### 0. Grundstruktur eines Kapitels
 - Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
 - Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
 
