@@ -1,3 +1,3 @@
 # Funktion - Freunde 
 
-![Stilvorschlag](https://github.com/user-attachments/assets/f2f57572-75b1-4d5d-8a94-1bbd0f670421)
+Freunde sind Personen, die die App verwenden und von einem anderen User in seine "Freundeliste" aufgenommen wurden. Die Funktion soll dazu dienen den User zu motivieren seine Aufgaben zu erfüllen, da hinzugefügte Freunde Meilensteine sehen können. Außerdem bindet es den User mehr an die Anwendung, da er einen Emotionalen bezug zu anderen Personen hat, die die App ebenfalls nutzen und er mit ihnen auf diesem Wege interagieren kann. 

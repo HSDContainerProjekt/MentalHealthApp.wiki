@@ -2,7 +2,7 @@ Inhaltsverzeichnis des Wikis
 #### HauptFunktionen
 - [Routinen und Statistiken](RoutinenStatistiken)
 - [Freunde](Freunde)
-- [Externe Ressource](ExterneRessource)
+- [Externe Ressource](ExterneRessourcen)
 #### Weitere Funktionen
 - [Sprache](Sprache)
 - [Themes](Themes)
