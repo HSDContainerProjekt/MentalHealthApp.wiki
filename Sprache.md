@@ -1,5 +1,5 @@
 # Sprache [#1](../issues/1)
-Die App unterstützt mehrere Sprachen, welche abhängig der Handyeinstellung gewählt wird.
+Die App unterstützt verschiedene Sprachen, welche abhängig der individuellen Handyeinstellung gewählt werden.
 
 ## Unterstützte Sprachen
 - Englisch 'en'

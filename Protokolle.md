@@ -1,4 +1,10 @@
 # Protokolle
 
+Zur nachvollziebaren Dokumentation unseres Entscheidungsprozesses, während der Entwicklung unserer Anwendung werden Protokolle angelegt. Weiterführend erfüllen die Prokolle die Funktion, den Projekttreffen einen strukturierten Leitfaden zu bieten und das alle wichtigen Punkte der Beteiligten des Teams abgearbeitet werden. Auch wird die Aufgabenverteilung bis zu dem nächsten Treffen geplant und festgehalten. 
+
+## Protokoll - Dokumentvorlage 
 * [Protokoll_DD_MM_YY](Protokoll_DD_MM_YY)
+
+## Protokollübersicht
+
 * [Protokoll_13_11_24](Protokoll_13_11_24)

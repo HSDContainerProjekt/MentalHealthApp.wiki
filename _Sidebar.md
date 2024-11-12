@@ -1,13 +1,22 @@
 Inhaltsverzeichnis des Wikis 
-- [Hauptseite](Home)
-- [Kapitelstruktur](Kapitelstruktur)
-  - [1. landing_page | Startseite](Startseite)
-  - [2. table_of_contents | Inhaltsverzeichnis](Inhaltsverzeichnis)
-  - [3. main_page | Hauptseite](Hauptseite)
-  - [4. routine_tracking | Routinentracking](Routinentracking)
-  - [5. friend_collection | Freundebuch](Freundebuch)
-  - [6. resources | Ressourcen](Ressourcen)
-
-Technische Details
+#### HauptFunktionen
+- [Routinen und Statistiken](RoutinenStatistiken)
+- [Freunde](Freunde)
+- [Externe Ressource](ExterneRessource)
+#### Weitere Funktionen
+- [Sprache](Sprache)
+- [Themes](Themes)
+#### Design
+- [Generaller Aufbau des UI](AufbauUI)
+  - [Startseite](StartseiteUI)
+  - [Hauptseite](HauptseiteUI)
+  - [Routinen und Statistiken](RoutinenStatistikenUI)
+  - [Freunde](FreundeUI)
+  - [Externe Ressourcen](ExterneRessourcenUI)
+- [Tier](Tier)
+- ...
+#### Organisatorisches
 - [Regularien](Regularien)
-- [Sprachen](Localization)
+- [Protokolle](Protokolle)
+#### Weiteres
+- [Anforderungsanalyse](Anforderungsanalyse)

@@ -3,6 +3,8 @@ Author: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKamps
 
 Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer sollen ihre eigene Lebensweise tracken können um diese zu verbessern. Besonders ist, dass die getrackten positiven Eigenschaften in Form eines Tieres wiedergespiegelt werden. Da die App eine Art Tagebuch der Eigenengesundheit ist wird diese auch als Buch dargestellt. Desweiteren bietet die App eine Möglichkeit sich Freunden zu vernetzten, um sich gegenseitig zu motivieren und zu unterstützen die selbstgesetzten Ziele zu ererichen.
 
+Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel umfasst. Ein Themenbereich definiert einen Aspekt der Anwendung, mit ihren Unterkategorien. 
+
 ## Inhaltsverzeichnis
 #### HauptFunktionen
 - [Routinen und Statistiken](RoutinenStatistiken)
@@ -11,7 +13,7 @@ Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer 
 #### Weitere Funktionen
 - [Sprache](Sprache)
 - [Themes](Themes)
-#### Designe
+#### Design
 - [Generaller Aufbau des UI](AufbauUI)
   - [Startseite](StartseiteUI)
   - [Hauptseite](HauptseiteUI)
@@ -21,7 +23,7 @@ Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer 
 - [Tier](Tier)
 - ...
 #### Organisatorisches
-- [Regularien](Regularien)
+- [Bennenungsregularien des Codes](Regularien)
 - [Protokolle](Protokolle)
 #### Weiteres
 - [Anforderungsanalyse](Anforderungsanalyse)

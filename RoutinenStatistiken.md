@@ -1,4 +1,7 @@
-# Routine/Tracking
+# Funktion - Routine/Tracking
+Durch Routinen kann der Nutzer seine Verhaltensangewohnheiten tracken. Routinen fragen den Nutzer, ob dieser eine Aufgabe erledigt hat. Der Nutzer muss dabei selber bewerten wie gut er diese Aufgabe erledigt hat.
+
+
 Um gute Angewohnheiten zu itablieren und zu festigen, ist es wichtig diese Häufig und immer wieder zu wiederholen. Daher und um sich an eine gesunde lebensweise regelmäßig zu erinnern, hat die App möglichkeiten zum Tracking integriert. 
 
 Routinen sind Tätigkeiten, welche dem Nutzer in festen Intervallen angezeigt werden. Dies geschieht sowohl beim starten der App auf dem Hauptbildschirm, als auch bei abwesendheit durch Benachrichtungen. 
@@ -13,3 +16,5 @@ Eigenschaften von Routinen:
   - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
 
+
+![Priorisierung Aufgaben](https://github.com/user-attachments/assets/0c4016d6-c5c4-49a4-97e5-0a869d244c64)
