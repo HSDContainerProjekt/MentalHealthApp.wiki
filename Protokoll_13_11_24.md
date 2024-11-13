@@ -5,9 +5,9 @@ Protokoll geschrieben von: -
 Topics:
 1. Protokoll vom letzten Mal abgesegnet
 2. Rückblick auf die letzte Woche
-3. Top 1 ...
+3. Flutter streichen. Stattdessen WebApp machen!
 4. Top 2 ...
-3. Aufgaben für die nächste Woche
+5. Aufgaben für die nächste Woche
 
 Tops | Inhalt | Endtscheidungen
 -------- | -------- | -------- 
