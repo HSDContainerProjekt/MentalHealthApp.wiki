@@ -17,4 +17,7 @@ Eigenschaften von Routinen:
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
 
 
+![Alt text here](Routines.svg)
+
+
 ![Priorisierung Aufgaben](https://github.com/user-attachments/assets/0c4016d6-c5c4-49a4-97e5-0a869d244c64)
