@@ -1,4 +1,5 @@
 # Aufbau UI 
+[Figma Prototyp](https://www.figma.com/design/9BmsFEVDZr6f8nJLquPZLV/Untitled?node-id=0-1&t=puDyha67ZsPn4w5e-1)
 
 - Jede Seite der Anwendung ist am unteren Bildrand mit mit Navigationsreitern ausgestattet. Diese unterstützen dass Inhaltsverzeichnis und dienen zum schnellen Wechseln zwischen den Seiten. 
 - Jede Seite der Anwendung ist mit einem Knopf ausgestattet, welcher das Einstellungsmenü öffnet.
