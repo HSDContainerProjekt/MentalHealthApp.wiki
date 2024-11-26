@@ -22,4 +22,4 @@ Inhaltsverzeichnis des Wikis
 - [Protokolle](Protokolle)
 #### Weiteres
 - [Anforderungsanalyse](Anforderungsanalyse)
-- [Kozept Fragebogen](Fragebogen)
+- [Konzept Fragebogen](Fragebogen)
