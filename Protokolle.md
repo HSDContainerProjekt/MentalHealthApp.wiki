@@ -8,3 +8,4 @@ Zur nachvollziebaren Dokumentation unseres Entscheidungsprozesses, während der 
 ## Protokollübersicht
 
 * [Protokoll_13_11_24](Protokoll_13_11_24)
+* [Protokoll_20_11_24](Protokoll_20_11_24)
