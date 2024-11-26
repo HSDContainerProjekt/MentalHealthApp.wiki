@@ -16,7 +16,7 @@ Inhaltsverzeichnis des Wikis
 - [Tier](Tier)
 - ...
 #### Name der App
--
+- [Liste mit Vorschlägen](Liste mit Vorschlägen)
 #### Organisatorisches
 - [Regularien](Regularien)
 - [Protokolle](Protokolle)
