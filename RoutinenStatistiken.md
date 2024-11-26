@@ -15,9 +15,7 @@ Eigenschaften von Routinen:
   - Zahlenbereich (Slider oder einzugebende Zahl (min und max Wert))
   - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
+  - Progres. Es muss ein Ziel erreicht werden, zu welchem immer wieder etwas hinzu addiert werden kann. 
 
 
 ![Alt text here](Routines.svg)
-
-
-![Priorisierung Aufgaben](https://github.com/user-attachments/assets/0c4016d6-c5c4-49a4-97e5-0a869d244c64)
