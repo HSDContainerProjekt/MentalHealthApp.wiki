@@ -16,6 +16,7 @@ Eigenschaften von Routinen:
   - Ereignisbeschreibung für z.B. Gefühlstagebuch etc. (ein Textfeld)
   - Auswahl vorgegebener Aussagen (Mehrer Buttons, welche man Auswählen kann)
   - Progres. Es muss ein Ziel erreicht werden, zu welchem immer wieder etwas hinzu addiert werden kann. 
+  - Hallo
 
 
 ![Alt text here](Routines.svg)
