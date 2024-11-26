@@ -1,4 +1,4 @@
-# Protokoll vom DD.MM.YY
+# Protokoll vom 20.11.24
 Anwesende Personen: Jan, Nina, Lilli, Svenja, Kord
 
 Protokoll geschrieben von: Nina
