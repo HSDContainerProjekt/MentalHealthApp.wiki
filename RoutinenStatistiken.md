@@ -20,3 +20,7 @@ Eigenschaften von Routinen:
 
 
 ![Alt text here](Routines.svg)
+
+
+Potentielle Erweiterungen: 
+- Loginstreak des Nutzers 
