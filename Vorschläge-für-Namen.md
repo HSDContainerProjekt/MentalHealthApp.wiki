@@ -4,7 +4,7 @@ Hier können Vorschläge gemacht werden für Namen für die App
 * Next step
 * one step
 * mental Frörnchen
-* [x] pocket Frörnchen 
+* [x] pocket Frörnchen :star:
 * Mental P(he)alth
 * Frönchen: Pocket Pen Pal
 * Aid-en: Your mental health Assistant 
