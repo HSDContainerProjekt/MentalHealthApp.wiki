@@ -1,6 +1,6 @@
 Hier können Vorschläge gemacht werden für Namen für die App
 * (Pocket) Pen Pal 
-* Mindly
+* Mindly (ist bereits der Name einer etablierten App)
 * Next step
 * one step
 * mental Frörnchen
