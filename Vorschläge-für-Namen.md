@@ -9,4 +9,4 @@ Hier können Vorschläge gemacht werden für Namen für die App
 * Frönchen: Pocket Pen Pal
 * Aid-en: Your mental health Assistant 
 * Band Aid-en: A Band Aid for your Mind
-* Band Aid-en: The Frönchen for your Mind
+* Band Aid-en: The Frönchen for your Mind ‼️
