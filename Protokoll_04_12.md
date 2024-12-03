@@ -8,6 +8,8 @@ Topics:
 2. Rückblick auf die letzte Woche
 3. Top 1 Gespräch mit Anna Graaf
 4. Top 2 Fragebogen verschicken
+5. Top 3 Design Zwischenstand
+6. Top 4 Entscheidung Backlog
 3. Aufgaben für die nächste Woche
 
 Tops | Inhalt | Endtscheidungen
