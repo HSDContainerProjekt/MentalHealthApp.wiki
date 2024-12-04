@@ -1,6 +1,5 @@
 Hier können Vorschläge gemacht werden für Namen für die App
 * (Pocket) Pen Pal 
-* Mindly (ist bereits der Name einer etablierten App)
 * Next step
 * one step
 * Mental Healing: One step at a time
@@ -12,5 +11,4 @@ Hier können Vorschläge gemacht werden für Namen für die App
 * Aid-en: Your mental health Assistant 
 * Band Aid-en: A Band Aid for your Mind
 * Band Aid-en: The Frönchen for your Mind ‼️
-* Harmoni
 * Bloom
