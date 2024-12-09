@@ -8,6 +8,7 @@ Inhaltsverzeichnis des Wikis
 - [Themes](Themes)
 #### Design
 - [Generaller Aufbau des UI](AufbauUI)
+  - [Inhaltsverzeichnis](InhaltsverzeichnisUI)
   - [Startseite](StartseiteUI)
   - [Hauptseite](HauptseiteUI)
   - [Routinen und Statistiken](RoutinenStatistikenUI)
