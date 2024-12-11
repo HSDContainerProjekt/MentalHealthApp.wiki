@@ -10,4 +10,27 @@ Das Tier hat die Funktion dem User eine Projektionsfläche zu bieten. Das Tier b
 
 Die Gamifizierte To To App, soll den User motivieren seine Aufgaben zu erledigen und dies erleichtern. Die Person hat einen Strukturierten Tagesablauf vor sich, für dessen Erstellung er keine Kapazitäten aufbringen muss. Energie die gespart wird, kann in die Erfüllung der Aufgaben investiert werden. Zusätzlich wird an Aufgaben erinnert um diese in das aktive Bewusstsein der Person zu rufen. 
 
-Werden Aufgaben erfolgreich über einen individuellen Zeitraum erfüllt, erhält der User Accesoires für seinen Charakter, weche die Aufgaben wiederspiegeln. Diese Gegenstände bringen keinen Bonus und können auch nicht wieder verloren gehen (Durch bspw. nicht erfüllen von Aufgaben). 
+Badges: 
+Beim durchführen von Aufgaben kann man durch das n-Male erreichen Meilensteine freischalten, die im Kalender in form von Badges vermerkt werden. 
+
+Visualisierung: 
+- Startseite: 
+    - Tätigkeit 
+        - Idle Tanz 
+    - Mood
+        - neutral 
+
+- HauptSeite:
+    - default: Idle 
+    - Reagiert auf erfolgreiches Durchführen einer Aufgabe 
+    - Reagiert auf "Pausieren" 
+
+- Routinen: 
+    - default Vorschaubild für Routinen
+
+- Freunde:
+    - Freundebuchseite "Foto" 
+    - idle animation 
+
+- Ressourcen: 
+    - -
