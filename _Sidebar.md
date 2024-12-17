@@ -25,3 +25,4 @@ Inhaltsverzeichnis des Wikis
 - [Anforderungsanalyse](Anforderungsanalyse)
 - [Konzept Fragebogen](Konzept-Fragebogen)
 - [fertiger Fragebogen](fertiger-Fragebogen)
+- [Ergebnisse Fragebogen]
