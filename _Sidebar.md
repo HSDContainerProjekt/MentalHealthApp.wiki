@@ -25,5 +25,5 @@ Inhaltsverzeichnis des Wikis
 - [Anforderungsanalyse](Anforderungsanalyse)
 - [Konzept Fragebogen](Konzept-Fragebogen)
 - [fertiger Fragebogen](fertiger-Fragebogen)
-- [Ergebnisse Fragebogen]https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Ergebnisse-Fragebogen
+- [Ergebnisse Fragebogen](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Ergebnisse-Fragebogen)
 
