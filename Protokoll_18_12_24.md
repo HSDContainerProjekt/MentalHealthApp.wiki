@@ -15,8 +15,8 @@ Tops | Inhalt | Endtscheidungen
 -------- | -------- | -------- 
 Protokoll vom letzten mal | - | -
 Rückblick auf die letzte Woche| - | -
-Top 1  | - | -
-Top 2  | - | -
+Top 1  | Deadlines | Projektdeadline 09.03.25, Wiki-/Präsentationsdeadline 16.03.25
+Top 2  | Appname | -
 Aufgaben für die nächste Woche | - | -
 
 

@@ -33,4 +33,4 @@ Visualisierung:
     - idle animation 
 
 - Ressourcen: 
-    - -
+    - 
