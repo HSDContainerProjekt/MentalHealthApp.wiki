@@ -16,7 +16,12 @@ Tops | Inhalt | Endtscheidungen
 Protokoll vom letzten mal | - | -
 Rückblick auf die letzte Woche| - | -
 Top 1  | Deadlines | Projektdeadline 09.03.25, Wiki-/Präsentationsdeadline 16.03.25
-Top 2  | Appname | -
+Top 2  | Appname | Frörnchen: Pocket Pen Pal
+Top 3  | Assets: Hintergrundbild, Icons, Farbschema, Schriftart ( Überschriften, Text -> Verschiedene), Stilschema (Schriftgröße, Buttons) etc. | 
+Top 4  | Stilentscheidung | simple, cartoonisch
+Top 5  | Font | Google Font: Patrick Hand https://fonts.google.com/specimen/Patrick+Hand?categoryFilters=Feeling:%2FExpressive%2FPlayful 
+
+
 Aufgaben für die nächste Woche | - | -
 
 
