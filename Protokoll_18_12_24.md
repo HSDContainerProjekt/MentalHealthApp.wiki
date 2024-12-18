@@ -17,7 +17,7 @@ Protokoll vom letzten mal | - | -
 Rückblick auf die letzte Woche| - | -
 Top 1  | Deadlines | Projektdeadline 09.03.25, Wiki-/Präsentationsdeadline 16.03.25
 Top 2  | Appname | Frörnchen: A Pocket Pen Pal
-Top 3  | Assets: Hintergrundbild, Post It Popup Design 
+Top 3  | Hintergrundbild | Svenja sucht ein Bild raus
 Top 4  | Stilentscheidung | simple, cartoonisch
 Top 5  | Font | Google Font: Patrick Hand https://fonts.google.com/specimen/Patrick+Hand?categoryFilters=Feeling:%2FExpressive%2FPlayful 
 Top 6 | Themes | kein default dark/ light Theme, eigene Theme Klasse, bei jeder Verwendung eines Stilbaren Objekts, ins Git File schauen und die Liste ergänzen !
