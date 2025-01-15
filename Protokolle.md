@@ -12,3 +12,5 @@ Zur nachvollziebaren Dokumentation unseres Entscheidungsprozesses, während der 
 * [Protokoll26__11_24](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Protokoll_26_11_24)
 * [Protokoll_04_12_24](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Protokoll_04_12)
 * [Protokoll_18_12_24](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Protokoll_18_12_24)
+* [Protokoll_08_01_25](Protokoll_08_01_25)
+* [Protokoll_15_01_25](Protokoll_15_01_25)
