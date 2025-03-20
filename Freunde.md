@@ -1,3 +1,3 @@
 # Funktion - Freunde 
 
-Freunde sind Personen, die die App verwenden und von einem anderen User in seine "Freundeliste" aufgenommen wurden. Die Funktion soll dazu dienen den User zu motivieren seine Aufgaben zu erfüllen, da hinzugefügte Freunde Meilensteine sehen können. Außerdem bindet es den User mehr an die Anwendung, da er einen Emotionalen bezug zu anderen Personen hat, die die App ebenfalls nutzen und er mit ihnen auf diesem Wege interagieren kann. 
+Freunde sind Personen, die die App verwenden und von einem anderen User in seine "Freundeliste" aufgenommen wurden. Die Funktion soll in Zukunft dazu dienen den User zu motivieren seine Aufgaben zu erfüllen, da hinzugefügte Freunde Meilensteine sehen können. Außerdem bindet es den User mehr an die Anwendung, da er einen Emotionalen bezug zu anderen Personen hat, die die App ebenfalls nutzen und er mit ihnen auf diesem Wege interagieren kann. 
