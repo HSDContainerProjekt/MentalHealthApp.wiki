@@ -13,13 +13,13 @@ Die friend_collection_friend bildet die einzelnen Seiten der jeweiligen befreund
 
 
 
-Eine Freundebuchseite zeigt eine Übersicht an Badges, die man durch erfüllen der Aufgaben sammeln kann.
 Eine Freundebuchseite umfasst an Informationen: 
 - So Sehe ich aus: (Bild des Avatar) 
 
 Beispiele: 
 
 - Das ist mein Name:
+- Das ist mein Spitzname:
 - An dem Tag habe ich Geburtstag:
 - Das ist mein Sternzeichen:
 - So Groß bin ich:
