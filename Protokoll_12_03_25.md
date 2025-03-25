@@ -1,4 +1,4 @@
-# Protokoll vom 12.03.25
+# Protokoll_12_03_25
 Anwesende Personen: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974), [@Lilli](https://github.com/LiFiWi)
 
 Protokoll geschrieben von: Nina
