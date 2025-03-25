@@ -15,7 +15,7 @@ Inhaltsverzeichnis des Wikis
   - [Freunde](FreundeUI)
   - [Hilfsangebote](HilfsangeboteUI)
 - [Tier](Tier)
-- ...
+
 #### Name der App
 - [Vorschläge für Namen](Vorschläge-für-Namen)
 #### Organisatorisches
@@ -27,4 +27,5 @@ Inhaltsverzeichnis des Wikis
 - [fertiger Fragebogen](fertiger-Fragebogen)
 - [Ergebnisse Fragebogen](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Ergebnisse-Fragebogen)
 - [Anmerkungen der Psychologin](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Anmerkungen-Anna)
+- [Auswertung Fragebogen](https://github.com/HSDContainerProjekt/MentalHealthApp/wiki/Auswertung-Fragebogen)
 
