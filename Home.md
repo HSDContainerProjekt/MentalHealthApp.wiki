@@ -11,6 +11,11 @@ Die App ist Teil eines Hochschulprojektes an der Hochschule Düsseldorf.
 
 ## Inhalt
 - [Bedienungsanleitung](Bedienungsanleitung)
+- [Designentscheidungen](Designentscheidungen)
 - [Regularien](Regularien)
 - [Protokolle](Protokolle)
 - [Anforderungsanalyse](Anforderungsanalyse)
+
+### Konzeptionelles
+- [Tier](Tier)
+- [AufbauUI](AufbauUI)

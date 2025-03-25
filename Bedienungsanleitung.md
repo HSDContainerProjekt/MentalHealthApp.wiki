@@ -19,8 +19,13 @@ Im inneren ist das Buch in 4 Kapitel gegliedert. Die Hauptseite, die Routinenüb
 <p align="center">Das Inhaltsverzeichnis</p>
 
 
-Weitere kapitelbezogenen Bedienungsaleitungen:
-  - [Hauptseite](HauptseiteUI)
-  - [Routinen](RoutinenUI)
-  - [Freunde](FreundeUI)
-  - [Hilfsangebote](HilfsangeboteUI)
+Die Kapitel:
+  - [Hauptseite](Hauptseite)
+  - [Routinen](Routinen)
+  - [Freunde](Freunde)
+  - [Hilfsangebote](Hilfsangebote)
+  
+Weitere Funktionen 
+- [Sprache](Sprache)
+- [Benachrichtigungen](Benachrichtigungen)
+
