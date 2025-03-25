@@ -1,4 +1,4 @@
-# Protokoll vom DD.MM.YY
+# Protokoll vom 07.03.25
 Anwesende Personen: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Lilli](https://github.com/LiFiWi)
 
 Protokoll geschrieben von: Lilli
