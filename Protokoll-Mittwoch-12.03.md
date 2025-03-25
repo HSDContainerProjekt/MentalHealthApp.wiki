@@ -9,7 +9,7 @@ Topics:
 3. Top 1 finale Änderungen am Layout
 4. Top 2 Animationen einbinden
 5. Top 3 Präsentation
-5. Aufgaben für die nächste Woche
+6. Aufgaben für die nächste Woche
 
 Tops | Inhalt | Entscheidungen
 -------- | -------- | -------- 
