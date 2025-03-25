@@ -13,7 +13,7 @@ Inhaltsverzeichnis des Wikis
   - [Hauptseite](HauptseiteUI)
   - [Routinen und Statistiken](RoutinenStatistikenUI)
   - [Freunde](FreundeUI)
-  - [Externe Ressourcen](ExterneRessourcenUI)
+  - [Hilfsangebote](HilfsangeboteUI)
 - [Tier](Tier)
 - ...
 #### Name der App
