@@ -1,6 +1,6 @@
 # Protokoll vom 13.11.24
-Anwesende Personen: Jan, Jonas, Kord, Nina
-Protokoll geschrieben von: Jonas
+Anwesende Personen:  [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974)
+Protokoll geschrieben von: [@Jonas](https://github.com/JonasKampshoff)
 
 Topics:
 1. Protokoll vom letzten Mal abgesegnet
