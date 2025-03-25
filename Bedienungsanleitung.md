@@ -5,9 +5,9 @@ Frörnchen: Pocket Pen Pal ist ein digitales Buch für die persönliche mentale 
 Beim ersten Starten der App kann der Nutzer seinen Begleiter wählen. Zur Auswahl stehen Froggo oder das Namengebende Frörnchen.
 
 <p align="center">
-    <img src="Wahlfroggo.png" alt="drawing" style="width:150px;"/>
-    <img src="MaskotchenAuswahl.png" alt="drawing" style="width:200px;"/>
-    <img src="Wahlfrörnchen.png" alt="drawing" style="width:150px;"/>
+    <img src="Wahlfroggo.png"/>
+    <img src="MaskotchenAuswahl.png"/>
+    <img src="Wahlfrörnchen.png"/>
 </p>
 <p align="center">Auswahl der Masskotchen</p>
 
