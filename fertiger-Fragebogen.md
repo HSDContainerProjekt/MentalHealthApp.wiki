@@ -1,2 +1,0 @@
-Hier ist der fertige Fragebogen. Ziel der Befragung sollte es sein zu zeigen, welche ersten Bedürfnisse bei der Zielgruppe da sind. Umfang der Befragung ist eine Teilnehmerzahl von ca 40-50.
-https://forms.office.com/Pages/DesignPageV2.aspx?subpage=design&FormId=39bCK4O960uvTGgXZwk3M5SLf2sRzs1DsRakRyGjF9JUOU5RNjJBQ1BXU0M3U0NRQzc0WVEyTVlJQS4u
