@@ -32,5 +32,3 @@ Visualisierung:
     - Freundebuchseite "Foto" 
     - idle animation 
 
-- Ressourcen: 
-    - 
