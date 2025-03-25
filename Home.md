@@ -1,8 +1,16 @@
 # Frörnchen: Pocket Pen Pal
 Author: [@Jan](https://github.com/Kckbn), [@Jonas](https://github.com/JonasKampshoff), [@Svenja](https://github.com/Svenja-Mezynski), [@Kord](https://github.com/kordRingewaldt), [@Nina](https://github.com/Nina974), [@Lilli](https://github.com/LiFiWi)
 
+<p align="center">
+    <img src="Titelbild.png" alt="drawing" style="width:200px;"/>
+</p>
 
+**Frörnchen: Pocket Pen Pal** ist eine App zur Unterstützung der mentalen Gesundheit. Nutzer*innen können ihre Gewohnheiten tracken und werden dabei von einem Maskottchen angefeuert. Bei Bedarf sind Links zu professioneller Hilfe eingebaut, und die Nutzer*innen können ihre Fortschritte mit Freunden teilen.
 
-Bei dem Projekt handelt es sich um eine App zur Mentalen Gesundheit. Die Nutzer sollen ihre eigene Lebensweise tracken können um diese zu verbessern. Besonders ist, dass die getrackten positiven Eigenschaften in Form eines Tieres wiedergespiegelt werden. Da die App eine Art Tagebuch der Eigenengesundheit ist wird diese auch als Buch dargestellt. Desweiteren bietet die App eine Möglichkeit sich Freunden zu vernetzten, um sich gegenseitig zu motivieren und zu unterstützen die selbstgesetzten Ziele zu ererichen.
+Die App ist Teil eines Hochschulprojektes an der Hochschule Düsseldorf.
 
-Die Anwendung ist wie ein Buch aufgebaut, wobei jeder Themenbereich ein Kapitel umfasst. Ein Themenbereich definiert einen Aspekt der Anwendung, mit ihren Unterkategorien. 
+## Inhalt
+- [Bedienungsanleitung](Bedienungsanleitung)
+- [Regularien](Regularien)
+- [Protokolle](Protokolle)
+- [Anforderungsanalyse](Anforderungsanalyse)
