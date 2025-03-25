@@ -16,4 +16,3 @@ Zur nachvollziebaren Dokumentation unseres Entscheidungsprozesses, während der 
 * [Protokoll_15_01_25](Protokoll_15_01_25)
 * [Protokoll_07_03_25](Protokoll_07_03_25)
 * [Protokoll_12_03_25](Protokoll_12_03_25)
-* [Protokoll_25_03_25](Protokoll_25_03_25)
